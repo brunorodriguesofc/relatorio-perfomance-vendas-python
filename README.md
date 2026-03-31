@@ -35,3 +35,22 @@ Classificação da loja:
 	•	Acumuladores
 	•	Cálculos percentuais
 	•	Organização lógica de código
+
+______
+
+
+📈 Exemplo de saída
+
+	RELATÓRIO DA LOJA
+
+Faturamento total: R$4.800,00
+Total de imposto: R$705,00
+
+Crescimento por mês:
+Jan: 20.0%
+Fev: 25.0%
+Mar: 25.0%
+
+Média de crescimento: 23.3%
+
+Classificação: Alta performance
